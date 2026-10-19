@@ -1,3 +1,4 @@
+```mermaid
 flowchart TD
     Start((Начало)) --> GetID[Получение UUID пользователя]
     GetID --> StaticCheck[Проверка статических правил из кода]
@@ -16,3 +17,4 @@ flowchart TD
     LoopStart -->|Нет| Combine[Объединить статические и динамические рекомендации]
     Combine --> Return[Вернуть ответ REST API / Отправить сообщение]
     Return --> End((Конец))
+```
